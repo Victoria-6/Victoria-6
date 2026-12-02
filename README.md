@@ -4,7 +4,7 @@
 - 🌱 Currently working on building up skills to switch careers.
 - 🌱 I’m interested in data science.
 - 🌱 Currently learning python programming language, SQL, R, Power BI, & Tableau.
-- 💞️ I’m looking to collaborate on: ** Open-source data science projects.
+- 💞️ I’m looking to collaborate on: ** Open-source data science projects.**
 
 <details>
 <summary><b>🛠️ View Detailed Technical Stack & Tooling</b></summary>
